@@ -12,3 +12,8 @@ Welcome to the Android-Ticketer wiki!
 
 * View Submitted Tickets
 
+## Extra Features:
+
+* Admin view tickets
+* Admin manage users
+
