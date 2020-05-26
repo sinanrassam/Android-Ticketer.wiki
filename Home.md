@@ -1,14 +1,14 @@
 Welcome to the Android-Ticketer wiki!
 
-Christian:
+## Christian:
 
-1- Sign in
+* Sign in
 
-3- Add Ticket info
+* Add Ticket info
 
-Sinan:
+## Sinan:
 
-2- Register
+* Register
 
-4- View Submitted Tickets
+* View Submitted Tickets
 
