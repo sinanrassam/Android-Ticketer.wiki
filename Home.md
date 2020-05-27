@@ -15,5 +15,6 @@ Welcome to the Android-Ticketer wiki!
 ## Extra Features:
 
 * Admin view tickets
+* Admin manage tickets
 * Admin manage users
 
